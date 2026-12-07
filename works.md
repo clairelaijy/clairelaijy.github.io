@@ -2,7 +2,7 @@
 title: Selected Works
 permalink: /works/
 ---
-Each item is labeled by type. Coursework is presented as coursework and is not peer-reviewed.
+Each item is labeled by type.
 {% assign ws = site.works | sort: "date" | reverse %}
 {% for w in ws %}
 <article class="entry">
