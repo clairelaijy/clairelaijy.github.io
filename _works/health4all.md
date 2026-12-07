@@ -3,7 +3,7 @@ published: false   # set to true (or delete this line) once you approve it and a
 title: California's Health4All Movement
 kind: Social Movement Research
 completed: ""
-date: 2026-01-01
+date: 2026-11-16
 themes: [Public Affair]
 context: Awaiting source material and approval.
 abstract: An analysis of collective action, immigrant rights advocacy, and the expansion of healthcare access in California.
