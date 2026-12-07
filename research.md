@@ -2,7 +2,7 @@
 title: Research
 permalink: /research/
 ---
-These are evolving research interests, not established areas of expertise. Edit each theme in the `_themes/` folder.
+These are evolving research interests, not established areas of expertise.
 {% assign themes = site.themes | sort: "order" %}
 {% for t in themes %}
 <section id="{{ t.slug }}" class="theme">
