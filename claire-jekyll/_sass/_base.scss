@@ -1,0 +1,17 @@
+$ucla:#2774AE;$navy:#003B5C;$mist:#F5F7FA;$ink:#252525;$rule:rgba(0,59,92,.18);
+*{box-sizing:border-box}
+html{font-size:100%;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:$ink;font:400 1rem/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:$navy;line-height:1.2;margin:0}
+h1{font-size:clamp(2.2rem,5vw,3.4rem)}h2{font-size:1.6rem;margin-top:2.5rem}h3{font-size:1.25rem}
+p{margin:.9rem 0}
+a{color:$ucla;text-decoration:underline;text-decoration-color:rgba(39,116,174,.35);text-underline-offset:.25em;transition:color .2s,text-decoration-color .2s}
+a:hover{color:$navy;text-decoration-color:$navy}
+:focus-visible{outline:3px solid $ucla;outline-offset:3px}
+::selection{background:$ucla;color:#fff}
+img{max-width:100%;height:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem}.skip:focus{left:1rem;top:1rem}
+.meta,.note{font-size:.9rem;color:rgba($ink,.72)}
+main{animation:fade .45s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){main{animation:none}*{transition:none!important}}

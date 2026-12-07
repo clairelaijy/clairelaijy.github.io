@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<section class="hero">
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p class="role">{{ page.role }}</p>
+    <div class="lead">{{ content }}</div>
+    <p class="actions">
+      <a href="{{ '/research/' | relative_url }}">Explore my research</a>
+      {% if site.cv_pdf %}<a href="{{ site.cv_pdf | relative_url }}" download>Download CV (PDF)</a>{% else %}<a href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>{% endif %}
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </p>
+  </div>
+  {% if site.portrait %}<img class="portrait" src="{{ site.portrait | relative_url }}" alt="Portrait of Jiaying Lai" width="600" height="750">{% endif %}
+</section>
+<section class="split">
+  <h2>Research interests</h2>
+  <dl class="interests">
+    {% assign themes = site.themes | sort: "order" %}
+    {% for t in themes %}<dt><a href="{{ '/research/' | relative_url }}#{{ t.slug }}">{{ t.title }}</a></dt><dd>{{ t.summary }}</dd>{% endfor %}
+  </dl>
+</section>
+<section class="split band">
+  <h2>Selected work</h2>
+  <div>
+    {% assign feat = site.works | where: "featured", true | sort: "date" | reverse %}
+    {% for w in feat %}
+    <article class="entry">
+      <h3><a href="{{ w.url | relative_url }}">{{ w.title }}</a></h3>
+      <p class="meta">{{ w.kind }}, {{ w.completed }}</p>
+      <p>{{ w.abstract }}</p>
+    </article>{% endfor %}
+    <p><a href="{{ '/works/' | relative_url }}">All selected works</a></p>
+  </div>
+</section>
