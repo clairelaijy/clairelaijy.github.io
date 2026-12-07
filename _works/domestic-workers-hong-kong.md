@@ -1,11 +1,11 @@
 ---
 title: "Foreign Domestic Workers in Hong Kong: A Discourse Audit"
-kind: Coursework
+kind: Research Project
 completed: July 2026
 date: 2026-07-10
 featured: true
 themes: [migration]
-context: Midterm project, POL SCI 139 (Politics of Migration), UCLA, Summer 2026. Course assignment; not peer-reviewed.
+context: International Relations, Politics of Migration, UCLA, Summer 2026.
 abstract: An audit of the public debate over migrant domestic workers in Hong Kong, based on news coverage, a CNN feature, Facebook posts and YouTube comments.
 question: Who drives the debate, which frames and language recur, and whose voices are missing?
 method: Close reading of news articles, a CNN story, social media posts and video comments, read against course concepts such as the New Economics of Labor Migration.
