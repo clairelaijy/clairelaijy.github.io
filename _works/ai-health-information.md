@@ -1,11 +1,11 @@
 ---
 title: AI-Generated Health Information Across National Contexts
-kind: Coursework
+kind: Research Project
 completed: December 2026
 date: 2026-12-06
 featured: true
 themes: [tech, ipe]
-context: Research project, POL SCI 139 (International Politics in Data), UCLA, Fall 2026.
+context: International Politics in Data, UCLA, Fall 2026.
 abstract: A comparative audit of how ChatGPT, Claude and DeepSeek answer the same BMI question when only the country named in the prompt changes, judged against local medical guidelines.
 question: Does the accuracy of chatbot answers to "Is a BMI of 27 considered obese?" change when only the country named in the prompt changes?
 method: On December 3, 2026, each chatbot answered four prompts (China, Japan, the United States, the United Kingdom) twice in new chats, for 24 replies. BMI 27 was chosen because Japan classes it as obesity (cutoff 25) while China (28), the US, the UK and the WHO (30) classify it as overweight. A codebook was written before reading the replies.
