@@ -26,7 +26,7 @@ I am interested in pursuing advanced academic research and developing a deeper u
 - Research design
 - Data analysis and visualization
 
-I am currently developing my skills in Python and quantitative research methods, with a particular interest in applying computational approaches to political science and social science research.
+I am currently developing my skills in R and quantitative research methods, with a particular interest in applying computational approaches to political science and social science research.
 
 ## Languages
 
