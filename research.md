@@ -14,7 +14,7 @@ I am interested in how political conflict, state policy, and economic structures
 * Global inequality and cross-border mobility
 * International political economy and global governance
 
-Related work: policy memo and discourse audit on migrant domestic workers in Hong Kong (Summer 2026)
+Related work: [Foreign Domestic Workers in Hong Kong: A Discourse Audit]({{ '/works/domestic-workers-hong-kong/' | relative_url }}) (Summer 2026)
 
 ## Technology, Policy & Society {#tech}
 
@@ -24,6 +24,8 @@ Technology changes the world. I am curious how emerging technologies influence a
 * Information accessibility
 * Cross-national variation in AI-generated information
 * Technology and social inequality
+
+Related work: [AI-Generated Health Information Across National Contexts]({{ '/works/ai-health-information/' | relative_url }})
 
 ## Migration, Citizenship & Identity {#migration}
 
@@ -43,5 +45,3 @@ As a Chinese, I am interested in the relationship between political institutions
 * China's one-child policy
 * Gender and marriage
 * Intergenerational relationships and elderly care
-
-Related work: [AI-Generated Health Information Across National Contexts](https://clairelaijy.github.io/works/ai-health-information/)
