@@ -1,27 +1,32 @@
-# Claire Lai: academic website
-Jekyll, Markdown, Liquid, SCSS. No build tools beyond Jekyll; works on GitHub Pages. Layout inspired by the editorial, research-first structure of luweiying.org; all code and copy here are original.
+# Jiaying Lai (Claire) · Academic Website / 个人学术网站
 
-## Publish on GitHub Pages
-1. Create a GitHub repository and push this folder to the `main` branch.
-2. In **Settings → Pages**, set **Source** to **GitHub Actions**. The workflow in `.github/workflows/pages.yml` builds and deploys on every push.
-3. In `_config.yml` set `url` to `https://USERNAME.github.io` (or your domain). For a project site without a custom domain, also set `baseurl: "/repo-name"`.
+Jiaying Lai（Claire）的个人学术网站，集中展示研究兴趣、项目、简历与联系方式，让导师、研究者和潜在合作者快速了解她的学术背景与工作。
 
-## Run locally
-`bundle install && bundle exec jekyll serve`, then open http://localhost:4000
+Jiaying Lai (Claire)'s academic website brings together her research interests, projects, CV, and contact details so faculty, researchers, and potential collaborators can quickly explore her background and work.
 
-## Edit content (all Markdown)
-- `index.md`, `about.md`, `cv.md`, `contact.md`: page text
-- `_themes/*.md`: the four research themes (`order` sets the sequence)
-- `_works/*.md`: one file per project. Front matter holds context, abstract, question, method, findings, limitations, `references`, `chart`, `themes`. Add any extra Markdown below the front matter. Use `published: false` to hide a project, `featured: true` to show it on the home page.
+[Visit website / 访问网站](https://clairelaijy.github.io/)
 
-## Files, figures, PDFs
-- Portrait: add `assets/images/portrait.jpg`, then uncomment `portrait:` in `_config.yml`.
-- CV PDF: add it to `assets/files/`, then uncomment `cv_pdf:` in `_config.yml`. Do not publish a resume that lists a phone number.
-- Project PDF: add to `assets/files/` and uncomment `pdf:` in that project's front matter.
-- Figures inside a project: `{% include figure.html src="/assets/images/fig1.png" alt="Describe the figure" caption="Figure 1. ..." %}`
+## Quick start / 快速启动
 
-## Custom domain
-Rename `CNAME.example` to `CNAME` and put your domain in it. At your registrar add the DNS records listed in GitHub's custom-domain guide, set the domain in **Settings → Pages**, and enable **Enforce HTTPS**. Update `url` in `_config.yml`.
+Requires Git, Ruby, and Bundler. / 需预先安装 Git、Ruby 和 Bundler。
 
-## Notes
-The contact page uses a plain email link, so there is no backend. Both PS139 projects are marked published; set `published: false` on any you have not approved.
+```sh
+git clone https://github.com/clairelaijy/clairelaijy.github.io.git
+cd clairelaijy.github.io
+bundle install
+bundle exec jekyll serve
+```
+
+Open / 打开 [http://localhost:4000](http://localhost:4000).
+
+## Update content / 更新内容
+
+| File / 文件 | Purpose / 用途 |
+| --- | --- |
+| `index.md`, `about.md` | Introduction and education / 个人简介与教育背景 |
+| `research.md`, `_themes/` | Research interests and homepage summaries / 研究兴趣与首页摘要 |
+| `works.md`, `_works/` | Project listing and individual projects / 项目列表与详情 |
+| `cv.md`, `assets/Jiaying_Lai_CV.pdf` | CV page and downloadable PDF / 简历页面与下载文件 |
+| `contact.md`, `_config.yml` | Contact page and site settings / 联系页面与网站配置 |
+
+Built with Jekyll, Markdown, Liquid, and SCSS; hosted on GitHub Pages. / 使用 Jekyll、Markdown、Liquid 和 SCSS 构建，托管于 GitHub Pages。
