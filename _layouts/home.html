@@ -7,7 +7,7 @@ layout: default
     <p class="role">{{ page.role }}</p>
     <div class="lead">{{ content }}</div>
     <p class="actions">
-      <a href="{{ '/research/' | relative_url }}">Explore my research</a>
+      <a href="{{ '/research/' | relative_url }}">Research</a>
       {% if site.cv_pdf %}<a href="{{ site.cv_pdf | relative_url }}" download>Download CV (PDF)</a>{% else %}<a href="{{ '/cv/' | relative_url }}">Curriculum vitae</a>{% endif %}
       <a href="{{ '/contact/' | relative_url }}">Contact</a>
     </p>
@@ -26,11 +26,8 @@ layout: default
   <div>
     {% assign feat = site.works | where: "featured", true | sort: "date" | reverse %}
     {% for w in feat %}
-    <article class="entry">
-      <h3><a href="{{ w.url | relative_url }}">{{ w.title }}</a></h3>
-      <p class="meta">{{ w.kind }}, {{ w.completed }}</p>
-      <p>{{ w.abstract }}</p>
-    </article>{% endfor %}
-    <p><a href="{{ '/works/' | relative_url }}">All selected works</a></p>
+    {% include work-entry.html work=w level=3 %}
+    {% endfor %}
+    <p><a href="{{ '/works/' | relative_url }}">All works</a></p>
   </div>
 </section>

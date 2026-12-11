@@ -1,11 +1,16 @@
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="{{ '/' | relative_url }}">Jiaying Lai</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.author }}</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Primary">
       {% for item in site.data.navigation %}
-        {% if item.url == '/' %}{% if page.url == '/' %}{% assign on = true %}{% else %}{% assign on = false %}{% endif %}{% else %}{% if page.url contains item.url %}{% assign on = true %}{% else %}{% assign on = false %}{% endif %}{% endif %}
-        <a href="{{ item.url | relative_url }}"{% if on %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% assign current = false %}
+        {% if page.url == item.url %}
+          {% assign current = true %}
+        {% elsif item.url != '/' and page.url contains item.url %}
+          {% assign current = true %}
+        {% endif %}
+        <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
   </div>

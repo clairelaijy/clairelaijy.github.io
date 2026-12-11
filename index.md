@@ -1,6 +1,6 @@
 ---
 layout: home
 title: Home
-role: Political Science | University of California, Los Angeles
+role: Political Science · UCLA
 ---
-I am an undergraduate Political Science student at the University of California, Los Angeles. My academic interests lie at the intersection of politics, migration, society, and identity. I am particularly interested in how political institutions, social structures, and individual experiences shape people's lives across national and cultural boundaries.
+I study Political Science at UCLA, with interests in migration, identity, Chinese politics, and technology. My work explores how policies and institutions shape everyday life.
