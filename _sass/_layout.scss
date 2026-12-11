@@ -34,6 +34,12 @@ dl.cv dt{font-weight:500;margin-top:1rem}dl.cv dd{margin:0}
 @media (max-width:760px){
   .hero,.split{grid-template-columns:1fr;gap:1.5rem}
   .hero{padding-top:2.5rem}.band{margin:0 -1.5rem}
-  .menu-toggle{display:inline-block}
-  nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}
+  .nav-ready .menu-toggle{display:inline-block;min-height:44px}
+  nav{display:flex;width:100%;flex-direction:column}
+  .nav-ready nav{display:none}.nav-ready nav.open{display:flex}
+  nav a{padding:.6rem 0}
+  .portrait{max-width:19rem}
+  .chart{padding:1rem}
+  .chart .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:.5rem}
+  .prose{overflow-wrap:anywhere}
 }
