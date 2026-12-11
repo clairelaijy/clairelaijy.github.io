@@ -30,4 +30,25 @@ Each page of the website corresponds to a file in this repository:
 | CV page and PDF download | `cv.md`, `assets/Jiaying_Lai_CV.pdf` |
 | Contact details and basic site settings | `contact.md`, `_config.yml` |
 
-`.md` files
+`.md` files are plain text files written in Markdown. You can open and edit them with any basic text editor.
+
+After editing, upload (push) your changes to GitHub. The website updates automatically, usually within a few minutes.
+
+### Want to preview the site on your own computer first?
+
+First install three free tools: Git, Ruby, and Bundler. Then run these commands one after another:
+
+```bash
+git clone https://github.com/clairelaijy/clairelaijy.github.io.git
+cd clairelaijy.github.io
+bundle install
+bundle exec jekyll serve
+```
+
+Finally, open http://localhost:4000 in your browser to see the site. (This address only works on your own computer.)
+
+### Glossary
+
+- **Jekyll**: a tool that automatically turns Markdown text files into web pages
+- **GitHub Pages**: GitHub's free website hosting service, where this site is hosted
+- **Markdown**: a simple writing format, for example `#` marks a heading
