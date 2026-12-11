@@ -1,0 +1,29 @@
+name: Check website
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - run: bundle exec jekyll build --strict_front_matter
+      - name: Check generated pages
+        run: |
+          test -f _site/index.html
+          test -f _site/research/index.html
+          test -f _site/works/index.html
+          test -f _site/assets/css/main.css
+          test ! -d _site/works/health4all
+          grep -q 'Foreign Domestic Workers' _site/research/index.html
+          grep -q 'AI-Generated Health Information' _site/research/index.html

@@ -1,0 +1,5 @@
+<article class="entry">
+  <h{{ include.level | default: 2 }}><a href="{{ include.work.url | relative_url }}">{{ include.work.title }}</a></h{{ include.level | default: 2 }}>
+  <p class="meta">{{ include.work.kind }}{% if include.work.completed %} · {{ include.work.completed }}{% endif %}</p>
+  <p>{{ include.work.abstract }}</p>
+</article>

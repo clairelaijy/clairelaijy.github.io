@@ -1,7 +1,6 @@
 ---
 title: Migration, Citizenship & Identity
 order: 1
-summary: How migration, language and family narratives shape belonging.
-topics: [International migration and immigration policy, Citizenship and belonging, Second-generation immigrant identity, Heritage language and cultural integration, Intergenerational immigrant experiences]
+summary: Migration, citizenship, and belonging across generations.
 ---
-My interests include international migration, immigration policy, citizenship, immigrant integration, and the experiences of second-generation immigrants. I am particularly interested in how language, cultural identity, and family migration narratives influence individuals' sense of belonging.
+I am interested in how immigration policy, language, and family histories shape belonging, especially among second-generation Chinese immigrants. Other interests include citizenship, marriage migration, workplace inequality, and international students.
