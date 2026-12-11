@@ -1,5 +1,5 @@
 ---
-title: Political Economy & International Relations
+title: Global Politics, Conflict & Labor Mobility
 order: 3
 summary: Institutions and economies across borders, inequality, and human mobility.
 topics: [International political economy, International relations, Global governance and international institutions, State–society relations, Economic inequality, Cross-border mobility]
