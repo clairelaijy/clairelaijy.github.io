@@ -1,5 +1,5 @@
 ---
-published: Thrue# set to true (or delete this line) once you approve it and add source material
+published: false # Draft: add source material before publishing.
 title: California's Health4All Movement
 kind: Social Movement Research
 completed: ""
